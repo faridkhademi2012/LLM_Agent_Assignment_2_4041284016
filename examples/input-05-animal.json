@@ -1,0 +1,18 @@
+{
+  "story_id": "public_02",
+  "child": {
+    "first_name": "سارا",
+    "age": 5,
+    "interests": ["حیوانات", "باغبانی"],
+    "favorite_character": "خرگوش کوچک",
+    "reading_level": "پیش‌دبستانی"
+  },
+  "story_request": {
+    "theme": "مهربانی",
+    "moral": "مهربانی با دیگران شادی می‌آورد",
+    "setting": "یک باغ بزرگ",
+    "target_word_count": 300,
+    "must_include": ["یک خرگوش کوچک", "یک گل آفتابگردان"],
+    "avoid": ["مرگ", "ترس شدید", "خشونت"]
+  }
+}

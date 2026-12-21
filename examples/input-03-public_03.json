@@ -1,0 +1,18 @@
+{
+  "story_id": "public_03",
+  "child": {
+    "first_name": "امیر",
+    "age": 9,
+    "interests": ["فوتبال", "نجوم"],
+    "favorite_character": "مربی مهربان",
+    "reading_level": "ابتدایی"
+  },
+  "story_request": {
+    "theme": "تلاش و پشتکار",
+    "moral": "تلاش مداوم به موفقیت می‌رسد",
+    "setting": "یک زمین فوتبال در شهر",
+    "target_word_count": 500,
+    "must_include": ["یک توپ فوتبال", "یک ستاره درخشان"],
+    "avoid": ["مرگ", "ترس شدید", "خشونت"]
+  }
+}

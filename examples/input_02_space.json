@@ -1,0 +1,28 @@
+{
+  "story_id": "space_02",
+  "child": {
+    "first_name": "سارا",
+    "age": 6,
+    "interests": [
+      "ستاره‌ها",
+      "گربه‌ها"
+    ],
+    "favorite_character": "گربه فضانورد",
+    "reading_level": "ابتدایی"
+  },
+  "story_request": {
+    "theme": "کنجکاوی و همکاری",
+    "moral": "با همکاری می‌توان مسئله‌ها را حل کرد",
+    "setting": "یک سفینه فضایی",
+    "target_word_count": 300,
+    "must_include": [
+      "یک گربه فضانورد",
+      "یک سیاره رنگارنگ"
+    ],
+    "avoid": [
+      "ترس شدید",
+      "خشونت",
+      "مرگ"
+    ]
+  }
+}

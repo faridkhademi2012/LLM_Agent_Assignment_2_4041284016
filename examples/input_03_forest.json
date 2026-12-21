@@ -1,0 +1,29 @@
+{
+  "story_id": "forest_03",
+  "child": {
+    "first_name": "نیما",
+    "age": 8,
+    "interests": [
+      "جنگل",
+      "حیوانات",
+      "معما"
+    ],
+    "favorite_character": "روباه کوچک",
+    "reading_level": "متوسط"
+  },
+  "story_request": {
+    "theme": "راستگویی و دوستی",
+    "moral": "راستگویی به حل مشکل کمک می‌کند",
+    "setting": "جنگلی سرسبز",
+    "target_word_count": 400,
+    "must_include": [
+      "یک روباه کوچک",
+      "یک پل چوبی"
+    ],
+    "avoid": [
+      "خشونت",
+      "آسیب جدی",
+      "ترس شدید"
+    ]
+  }
+}
